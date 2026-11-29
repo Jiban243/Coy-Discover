@@ -84,7 +84,7 @@ export function openDatabase(
 
   const location = isMemoryDatabase
     ? databasePath
-    : resolve(databasePath);
+    : resolve(/*turbopackIgnore: true*/ databasePath);
 
   if (!isMemoryDatabase) {
     mkdirSync(dirname(location), {
