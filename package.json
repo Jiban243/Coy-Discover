@@ -10,7 +10,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "db:seed": "node --conditions=react-server --import tsx scripts/seed.ts"
   },
   "dependencies": {
     "lucide-react": "^1.84.0",
