@@ -10,7 +10,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test",
+    "test:e2e": "node --conditions=react-server --import tsx scripts/test-browser.ts",
     "db:seed": "node --conditions=react-server --import tsx scripts/seed.ts",
     "audit:http": "node --conditions=react-server --import tsx scripts/audit-http.ts"
   },
